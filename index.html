@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IronPeak Construction | Building Your Vision Into Reality</title>
+  <meta
+    name="description"
+    content="Premium construction services for residential, commercial, renovation, and interior projects."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress-line" id="progressLine"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#hero">
+        <span class="brand-mark">IP</span>
+        <span class="brand-text">IronPeak Construction</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero parallax" id="hero">
+      <div class="overlay"></div>
+      <div class="container hero-content">
+        <h1 class="reveal fade-up">Building Your Vision Into Reality</h1>
+        <p class="reveal slide-up">
+          We deliver premium construction solutions with precision, safety, and
+          long-term value for every project.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary reveal zoom-in">Get Quote</a>
+          <a href="#contact" class="btn btn-secondary reveal zoom-in delay-1">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container two-col">
+        <div class="about-media reveal slide-left">
+          <img
+            src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"
+            alt="Construction team at worksite"
+            loading="lazy"
+          />
+        </div>
+        <div class="about-content reveal slide-right">
+          <h2>Trusted Builders for High-Value Projects</h2>
+          <p>
+            With a reputation built on engineering excellence and transparent
+            execution, IronPeak Construction partners with developers, businesses,
+            and homeowners to create durable, future-ready spaces.
+          </p>
+          <div class="counters">
+            <div class="counter-item">
+              <span class="counter" data-target="15">0</span>
+              <p>Years Experience</p>
+            </div>
+            <div class="counter-item">
+              <span class="counter" data-target="500">0</span>
+              <p>Projects Completed</p>
+            </div>
+            <div class="counter-item">
+              <span class="counter" data-target="100">0</span>
+              <p>Skilled Workers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <h2 class="section-title reveal fade-up">Our Core Services</h2>
+        <div class="service-grid">
+          <article class="service-card reveal stagger">
+            <div class="service-icon">🏠</div>
+            <h3>Residential</h3>
+            <p>Luxury homes and smart living spaces crafted for lasting quality.</p>
+          </article>
+          <article class="service-card reveal stagger">
+            <div class="service-icon">🏢</div>
+            <h3>Commercial</h3>
+            <p>Scalable office and retail construction tailored to business growth.</p>
+          </article>
+          <article class="service-card reveal stagger">
+            <div class="service-icon">🛠️</div>
+            <h3>Renovation</h3>
+            <p>High-impact upgrades that modernize and maximize property value.</p>
+          </article>
+          <article class="service-card reveal stagger">
+            <div class="service-icon">🧱</div>
+            <h3>Interior Work</h3>
+            <p>Premium interior finishing with precise detailing and clean delivery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal fade-up">Featured Projects</h2>
+        <div class="filters reveal fade-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="residential">Residential</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal scale-in" data-category="commercial">
+            <img
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+              alt="High-rise commercial building"
+              loading="lazy"
+            />
+          </article>
+          <article class="project-card reveal scale-in" data-category="residential">
+            <img
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80"
+              alt="Residential construction site"
+              loading="lazy"
+            />
+          </article>
+          <article class="project-card reveal scale-in" data-category="commercial">
+            <img
+              src="https://images.unsplash.com/photo-1626885930974-4b69aa21bbf9?auto=format&fit=crop&w=900&q=80"
+              alt="Construction workers and machinery"
+              loading="lazy"
+            />
+          </article>
+          <article class="project-card reveal scale-in" data-category="residential">
+            <img
+              src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=900&q=80"
+              alt="Modern finished residential house"
+              loading="lazy"
+            />
+          </article>
+          <article class="project-card reveal scale-in" data-category="commercial">
+            <img
+              src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80"
+              alt="Large commercial project with cranes"
+              loading="lazy"
+            />
+          </article>
+          <article class="project-card reveal scale-in" data-category="residential">
+            <img
+              src="https://images.unsplash.com/photo-1464146072230-91cabc968266?auto=format&fit=crop&w=900&q=80"
+              alt="Workers constructing home foundation"
+              loading="lazy"
+            />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="process">
+      <div class="container">
+        <h2 class="section-title reveal fade-up">Our Process</h2>
+        <div class="timeline">
+          <div class="timeline-progress" id="timelineProgress"></div>
+          <div class="timeline-step reveal slide-up">
+            <span>01</span>
+            <h3>Plan</h3>
+            <p>Requirement discovery, feasibility checks, and project roadmap.</p>
+          </div>
+          <div class="timeline-step reveal slide-up">
+            <span>02</span>
+            <h3>Design</h3>
+            <p>Technical planning and design refinement aligned to your goals.</p>
+          </div>
+          <div class="timeline-step reveal slide-up">
+            <span>03</span>
+            <h3>Build</h3>
+            <p>Disciplined site execution with strict safety and quality control.</p>
+          </div>
+          <div class="timeline-step reveal slide-up">
+            <span>04</span>
+            <h3>Deliver</h3>
+            <p>On-time handover with final inspections and complete documentation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <h2 class="section-title reveal fade-up">Client Testimonials</h2>
+        <div class="testimonial-track">
+          <article class="testimonial-card">
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80"
+              alt="Client portrait"
+            />
+            <p>
+              “IronPeak delivered our commercial tower with exceptional project
+              control and clear communication from start to finish.”
+            </p>
+            <h4>Michael R., Property Developer</h4>
+          </article>
+          <article class="testimonial-card">
+            <img
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80"
+              alt="Client portrait"
+            />
+            <p>
+              “Their team transformed our facility on schedule. The finish quality
+              and professionalism were truly premium.”
+            </p>
+            <h4>Sarah L., Operations Director</h4>
+          </article>
+          <article class="testimonial-card">
+            <img
+              src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=80"
+              alt="Client portrait"
+            />
+            <p>
+              “From planning to handover, every stage felt structured, reliable,
+              and expertly managed.”
+            </p>
+            <h4>Daniel K., Homeowner</h4>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta section parallax">
+      <div class="overlay"></div>
+      <div class="container cta-content reveal fade-up">
+        <h2>Let’s Build Something Great Together</h2>
+        <a href="#contact" class="btn btn-primary pulse">Start Your Project</a>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="map-wrap reveal slide-left">
+          <iframe
+            src="https://www.google.com/maps?q=Dubai%20Construction&output=embed"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Construction company location map"
+          ></iframe>
+        </div>
+        <form class="contact-form reveal slide-up">
+          <h3>Request a Quote</h3>
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email Address" required />
+          <input type="tel" placeholder="Phone Number" required />
+          <textarea rows="4" placeholder="Project Details" required></textarea>
+          <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a
+    class="whatsapp-btn"
+    href="https://wa.me/1234567890"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact us on WhatsApp"
+    >WhatsApp</a
+  >
+
+  <footer class="site-footer reveal fade-up">
+    <div class="container footer-wrap">
+      <p>© 2026 IronPeak Construction. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="Facebook">fb</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
